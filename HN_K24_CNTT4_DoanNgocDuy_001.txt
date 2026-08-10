@@ -13,7 +13,8 @@ câu 2:
 
 lỗ hổng 1: thêm @transactional lên trên phương thức createOrder()
 
-lỗ hổng 2: bỏ trường unitPrice trong OrderRequestDTO đi
+lỗ hổng 2: bỏ trường unitPrice trong OrderRequestDTO đi và lấy giá sản phẩm theo id sản phẩm
+đã lấy trong database
 
 
 câu 3:
