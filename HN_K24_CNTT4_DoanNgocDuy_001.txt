@@ -1,0 +1,21 @@
+câu 1:
+
+lỗ hổng 1: createOrder() không có @transactional
+khi xảy ra lỗi sẽ không roll back.
+Có thể dẫn đến hiện tượng bán nhiều hơn số lượng tồn kho khi lỗi xảy ra sau khi đã trừ số lượng
+
+lỗ hổng 2: OrderRequestDTO bao gồm trường unitPrice
+khiến cho khách hàng có thể nhập số tiền cho sản phẩm,
+gây thất thoát doanh thu
+
+
+câu 2:
+
+lỗ hổng 1: thêm @transactional lên trên phương thức createOrder()
+
+lỗ hổng 2: bỏ trường unitPrice trong OrderRequestDTO đi
+
+
+câu 3:
+
+ưu tiên lỗ hổng 2 vì vấn đề này dễ gặp và dễ bị khai thác hơn
